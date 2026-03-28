@@ -2,6 +2,8 @@
 
 [English](README.en.md)
 
+本README由LLM辅助生成，可能存在部分措辞不当，但内容、步骤已经严谨的人工审核
+
 ## 背景
 
 Brother 已正式停止了部分 DCP-T 系列喷墨打印机的 macOS CUPS 驱动支持。在较新版本的 macOS 上，这些型号无法再通过 **系统设置 → 打印机与扫描仪** 添加，Brother 官网现在仅推荐使用 **Brother iPrint&Scan** 作为替代方案，而Brother iPrint&Scan打印起来太麻烦。
