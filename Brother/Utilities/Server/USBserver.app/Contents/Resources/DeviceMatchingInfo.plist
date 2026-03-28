@@ -1,0 +1,910 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Version</key>
+	<string>1.0</string>
+	<key>usb</key>
+	<dict>
+		<key>BROtherVendorID</key>
+		<array>
+			<dict>
+				<key>BRModelName</key>
+				<string>bizhub 20</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x20c0</string>
+				<key>idVendor</key>
+				<string>0x132b</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>e-STUDIO240S</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0xC02C</string>
+				<key>idVendor</key>
+				<string>0x08a6</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>e-STUDIO241S</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0xC02D</string>
+				<key>idVendor</key>
+				<string>0x08a6</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>e-STUDIO300D</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0xC046</string>
+				<key>idVendor</key>
+				<string>0x08a6</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>e-STUDIO301DN</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0xC047</string>
+				<key>idVendor</key>
+				<string>0x08a6</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>e-STUDIO302DNF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0xC048</string>
+				<key>idVendor</key>
+				<string>0x08a6</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>pagepro 1580MF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x20ec</string>
+				<key>idVendor</key>
+				<string>0x132b</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>pagepro 1590MF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x20ea</string>
+				<key>idVendor</key>
+				<string>0x132b</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>bizhub 15</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x20ed</string>
+				<key>idVendor</key>
+				<string>0x132b</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>bizhub 16</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x20eb</string>
+				<key>idVendor</key>
+				<string>0x132b</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>bizhub 3000MF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x235a</string>
+				<key>idVendor</key>
+				<string>0x132b</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>bizhub 3080MF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x235b</string>
+				<key>idVendor</key>
+				<string>0x132b</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M8600DN</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x560f</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M8900DNF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x560e</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M3410</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5613</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M3420</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5614</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M1840</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5616</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M2040</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5615</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>F2070</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5617</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>F2071H</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5618</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M1851</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5620</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M2051</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5621</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>F2081</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5622</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>F2081H</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5623</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7405D</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x561a</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7615DNA</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x561b</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7605D</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x561c</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7455DNF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x561d</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7655DHF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x561e</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7675DXF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x561f</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7400 Pro</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5637</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7450F Pro</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5638</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7206W</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5624</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7216NWA</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5625</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7256WHF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5626</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7206</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5629</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7216</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x562a</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7255F</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x562b</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M7256HF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x562c</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M8650DN</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5630</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>M8950DNF</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x5631</string>
+				<key>idVendor</key>
+				<string>0x17ef</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M115 b</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0158</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M115 f</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0159</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M115 fs</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x015A</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M228 db</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0192</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M228 b</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0191</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M225 dw</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0190</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M268 dw</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0193</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M228 fb</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0196</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M228 z</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0197</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M225 z</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0194</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M265 z</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0195</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M268 z</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0198</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M260 z</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x01a7</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M115 w</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x017e</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M118 w</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x017f</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M115 fw</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0180</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M118 fw</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0181</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M115 z</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0182</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>DocuPrint M118 z</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x0183</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>MultiWriter 200F</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x01a9</string>
+				<key>idVendor</key>
+				<string>0x0550</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>MFP E514dw</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x590b</string>
+				<key>idVendor</key>
+				<string>0x413c</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>MFP E515dw</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x590c</string>
+				<key>idVendor</key>
+				<string>0x413c</string>
+			</dict>
+			<dict>
+				<key>BRModelName</key>
+				<string>MFP E515dn</string>
+				<key>device events</key>
+				<array>
+					<string>scan</string>
+				</array>
+				<key>device type</key>
+				<string>scanner</string>
+				<key>idProduct</key>
+				<string>0x590d</string>
+				<key>idVendor</key>
+				<string>0x413c</string>
+			</dict>
+		</array>
+	</dict>
+</dict>
+</plist>
